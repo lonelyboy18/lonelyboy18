@@ -139,6 +139,6 @@ Music is the reason Wilsify AI exists: chord detection, tabs and a tutor for pra
 
 <p><img src="./assets/h-join.svg" alt="JOIN THE PARTY: Find me online" width="100%"></p>
 
-<a href="https://discord.com/users/1429848989112733799"><img src="https://img.shields.io/badge/CONTACT-Discord-ffd319?style=for-the-badge&labelColor=0d0221" alt="Discord"></a> <a href="https://www.instagram.com/wilbur_lonelyboy_18/"><img src="https://img.shields.io/badge/INSTAGRAM-%40wilbur__lonelyboy__18-ff2975?style=for-the-badge&labelColor=0d0221" alt="@wilbur_lonelyboy_18"></a> <a href="mailto:wilburfernandes8@gmail.com"><img src="https://img.shields.io/badge/EMAIL-wilburfernandes8%40gmail.com-00f0ff?style=for-the-badge&labelColor=0d0221" alt="wilburfernandes8@gmail.com"></a>
+<a href="https://discord.com/users/1429848989112733799"><img src="https://img.shields.io/badge/CONTACT-Discord-ffd319?style=for-the-badge&labelColor=0d0221" alt="Discord"></a> <a href="https://www.instagram.com/wilbur_acoustix_18/"><img src="https://img.shields.io/badge/INSTAGRAM-%40wilbur__acoustix__18-ff2975?style=for-the-badge&labelColor=0d0221" alt="@wilbur_acoustix_18"></a> <a href="mailto:wilburfernandes8@gmail.com"><img src="https://img.shields.io/badge/EMAIL-wilburfernandes8%40gmail.com-00f0ff?style=for-the-badge&labelColor=0d0221" alt="wilburfernandes8@gmail.com"></a>
 
 <p align="center"><i>Turning ideas into real-world projects, one commit at a time.</i></p>
