@@ -1,169 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" width="540" height="330" role="img" aria-label="Player one stat sheet for Wilbur: class full-stack developer, level 3 final-year BCA student, with attribute bars">
-<rect width="540" height="330" fill="#0d0221"/>
-<rect x="1" y="1" width="538" height="328" fill="none" stroke="#3a1c71" stroke-width="2"/>
-<rect x="0" y="0" width="540" height="5" fill="#ffd319"/><rect x="0" y="325" width="540" height="5" fill="#ff2975"/>
+<defs>
+<pattern id="pd" x="192" width="12.3" height="10" patternUnits="userSpaceOnUse"><rect width="10.3" height="10" fill="#241047"/></pattern>
+<pattern id="py" x="192" width="12.3" height="10" patternUnits="userSpaceOnUse"><rect width="10.3" height="10" fill="#ffd319"/></pattern>
+<pattern id="pm" x="192" width="12.3" height="10" patternUnits="userSpaceOnUse"><rect width="10.3" height="10" fill="#ff2975"/></pattern>
+<pattern id="pc" x="192" width="12.3" height="10" patternUnits="userSpaceOnUse"><rect width="10.3" height="10" fill="#00f0ff"/></pattern>
+<pattern id="pp" x="192" width="12.3" height="10" patternUnits="userSpaceOnUse"><rect width="10.3" height="10" fill="#a855f7"/></pattern>
+<clipPath id="c0"><rect x="192" y="104" width="0" height="14"><animate attributeName="width" from="0" to="219.4" begin="0.40s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+<clipPath id="c1"><rect x="192" y="133" width="0" height="14"><animate attributeName="width" from="0" to="219.4" begin="0.65s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+<clipPath id="c2"><rect x="192" y="162" width="0" height="14"><animate attributeName="width" from="0" to="207.1" begin="0.90s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+<clipPath id="c3"><rect x="192" y="191" width="0" height="14"><animate attributeName="width" from="0" to="170.2" begin="1.15s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+<clipPath id="c4"><rect x="192" y="220" width="0" height="14"><animate attributeName="width" from="0" to="182.5" begin="1.40s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+<clipPath id="c5"><rect x="192" y="249" width="0" height="14"><animate attributeName="width" from="0" to="182.5" begin="1.65s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+<clipPath id="c6"><rect x="192" y="278" width="0" height="14"><animate attributeName="width" from="0" to="170.2" begin="1.90s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
+</defs>
+<rect width="540" height="330" fill="#0d0221"/><rect x="1" y="1" width="538" height="328" fill="none" stroke="#3a1c71" stroke-width="2"/>
+<rect width="540" height="5" fill="#ffd319"/><rect y="325" width="540" height="5" fill="#ff2975"><animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/></rect>
 <text x="20" y="38" font-family="Impact,Arial Black,sans-serif" font-size="26" fill="#ffd319">PLAYER ONE: WILBUR</text>
 <text x="20" y="60" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#00f0ff">CLASS  Full-stack developer   |   LVL 03  Final-year BCA</text>
 <text x="20" y="78" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#9b86c9">GUILD  Rosary College, Goa   |   NEXT  MCA</text>
 <text x="20" y="115" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#f0e9ff">PROBLEM SOLVING</text>
 <rect x="190" y="104" width="250" height="14" fill="#1a0b3a" stroke="#3a1c71"/>
-<rect x="192.0" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="204.3" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="216.6" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="228.9" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="241.2" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="253.5" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="265.8" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="278.1" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="290.4" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="302.7" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="315.0" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="327.3" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="339.6" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="351.9" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="364.2" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="376.5" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="388.8" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="401.1" y="106" width="10.3" height="10" fill="#ffd319"/>
-<rect x="413.4" y="106" width="10.3" height="10" fill="#241047"/>
-<rect x="425.7" y="106" width="10.3" height="10" fill="#241047"/>
-<text x="452" y="116" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ffd319">90/100</text>
+<rect x="192" y="106" width="246" height="10" fill="url(#pd)"/>
+<g clip-path="url(#c0)"><rect x="192" y="106" width="246" height="10" fill="url(#py)"/></g>
+<text x="452" y="116" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ffd319" opacity="0">90/100<animate attributeName="opacity" from="0" to="1" begin="1.20s" dur="0.3s" fill="freeze"/></text>
 <text x="20" y="144" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#f0e9ff">AI DEBUGGING</text>
 <rect x="190" y="133" width="250" height="14" fill="#1a0b3a" stroke="#3a1c71"/>
-<rect x="192.0" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="204.3" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="216.6" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="228.9" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="241.2" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="253.5" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="265.8" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="278.1" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="290.4" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="302.7" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="315.0" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="327.3" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="339.6" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="351.9" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="364.2" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="376.5" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="388.8" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="401.1" y="135" width="10.3" height="10" fill="#ff2975"/>
-<rect x="413.4" y="135" width="10.3" height="10" fill="#241047"/>
-<rect x="425.7" y="135" width="10.3" height="10" fill="#241047"/>
-<text x="452" y="145" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ff2975">90/100</text>
+<rect x="192" y="135" width="246" height="10" fill="url(#pd)"/>
+<g clip-path="url(#c1)"><rect x="192" y="135" width="246" height="10" fill="url(#pm)"/></g>
+<text x="452" y="145" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ff2975" opacity="0">90/100<animate attributeName="opacity" from="0" to="1" begin="1.45s" dur="0.3s" fill="freeze"/></text>
 <text x="20" y="173" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#f0e9ff">FRONTEND</text>
 <rect x="190" y="162" width="250" height="14" fill="#1a0b3a" stroke="#3a1c71"/>
-<rect x="192.0" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="204.3" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="216.6" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="228.9" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="241.2" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="253.5" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="265.8" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="278.1" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="290.4" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="302.7" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="315.0" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="327.3" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="339.6" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="351.9" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="364.2" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="376.5" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="388.8" y="164" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="401.1" y="164" width="10.3" height="10" fill="#241047"/>
-<rect x="413.4" y="164" width="10.3" height="10" fill="#241047"/>
-<rect x="425.7" y="164" width="10.3" height="10" fill="#241047"/>
-<text x="452" y="174" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#00f0ff">85/100</text>
+<rect x="192" y="164" width="246" height="10" fill="url(#pd)"/>
+<g clip-path="url(#c2)"><rect x="192" y="164" width="246" height="10" fill="url(#pc)"/></g>
+<text x="452" y="174" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#00f0ff" opacity="0">85/100<animate attributeName="opacity" from="0" to="1" begin="1.70s" dur="0.3s" fill="freeze"/></text>
 <text x="20" y="202" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#f0e9ff">BACKEND</text>
 <rect x="190" y="191" width="250" height="14" fill="#1a0b3a" stroke="#3a1c71"/>
-<rect x="192.0" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="204.3" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="216.6" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="228.9" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="241.2" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="253.5" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="265.8" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="278.1" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="290.4" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="302.7" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="315.0" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="327.3" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="339.6" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="351.9" y="193" width="10.3" height="10" fill="#a855f7"/>
-<rect x="364.2" y="193" width="10.3" height="10" fill="#241047"/>
-<rect x="376.5" y="193" width="10.3" height="10" fill="#241047"/>
-<rect x="388.8" y="193" width="10.3" height="10" fill="#241047"/>
-<rect x="401.1" y="193" width="10.3" height="10" fill="#241047"/>
-<rect x="413.4" y="193" width="10.3" height="10" fill="#241047"/>
-<rect x="425.7" y="193" width="10.3" height="10" fill="#241047"/>
-<text x="452" y="203" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#a855f7">70/100</text>
+<rect x="192" y="193" width="246" height="10" fill="url(#pd)"/>
+<g clip-path="url(#c3)"><rect x="192" y="193" width="246" height="10" fill="url(#pp)"/></g>
+<text x="452" y="203" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#a855f7" opacity="0">70/100<animate attributeName="opacity" from="0" to="1" begin="1.95s" dur="0.3s" fill="freeze"/></text>
 <text x="20" y="231" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#f0e9ff">GUITAR</text>
 <rect x="190" y="220" width="250" height="14" fill="#1a0b3a" stroke="#3a1c71"/>
-<rect x="192.0" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="204.3" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="216.6" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="228.9" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="241.2" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="253.5" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="265.8" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="278.1" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="290.4" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="302.7" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="315.0" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="327.3" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="339.6" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="351.9" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="364.2" y="222" width="10.3" height="10" fill="#ffd319"/>
-<rect x="376.5" y="222" width="10.3" height="10" fill="#241047"/>
-<rect x="388.8" y="222" width="10.3" height="10" fill="#241047"/>
-<rect x="401.1" y="222" width="10.3" height="10" fill="#241047"/>
-<rect x="413.4" y="222" width="10.3" height="10" fill="#241047"/>
-<rect x="425.7" y="222" width="10.3" height="10" fill="#241047"/>
-<text x="452" y="232" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ffd319">75/100</text>
+<rect x="192" y="222" width="246" height="10" fill="url(#pd)"/>
+<g clip-path="url(#c4)"><rect x="192" y="222" width="246" height="10" fill="url(#py)"/></g>
+<text x="452" y="232" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ffd319" opacity="0">75/100<animate attributeName="opacity" from="0" to="1" begin="2.20s" dur="0.3s" fill="freeze"/></text>
 <text x="20" y="260" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#f0e9ff">VIDEO EDITING</text>
 <rect x="190" y="249" width="250" height="14" fill="#1a0b3a" stroke="#3a1c71"/>
-<rect x="192.0" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="204.3" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="216.6" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="228.9" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="241.2" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="253.5" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="265.8" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="278.1" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="290.4" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="302.7" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="315.0" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="327.3" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="339.6" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="351.9" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="364.2" y="251" width="10.3" height="10" fill="#ff2975"/>
-<rect x="376.5" y="251" width="10.3" height="10" fill="#241047"/>
-<rect x="388.8" y="251" width="10.3" height="10" fill="#241047"/>
-<rect x="401.1" y="251" width="10.3" height="10" fill="#241047"/>
-<rect x="413.4" y="251" width="10.3" height="10" fill="#241047"/>
-<rect x="425.7" y="251" width="10.3" height="10" fill="#241047"/>
-<text x="452" y="261" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ff2975">75/100</text>
+<rect x="192" y="251" width="246" height="10" fill="url(#pd)"/>
+<g clip-path="url(#c5)"><rect x="192" y="251" width="246" height="10" fill="url(#pm)"/></g>
+<text x="452" y="261" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#ff2975" opacity="0">75/100<animate attributeName="opacity" from="0" to="1" begin="2.45s" dur="0.3s" fill="freeze"/></text>
 <text x="20" y="289" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#f0e9ff">CALISTHENICS</text>
 <rect x="190" y="278" width="250" height="14" fill="#1a0b3a" stroke="#3a1c71"/>
-<rect x="192.0" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="204.3" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="216.6" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="228.9" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="241.2" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="253.5" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="265.8" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="278.1" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="290.4" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="302.7" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="315.0" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="327.3" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="339.6" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="351.9" y="280" width="10.3" height="10" fill="#00f0ff"/>
-<rect x="364.2" y="280" width="10.3" height="10" fill="#241047"/>
-<rect x="376.5" y="280" width="10.3" height="10" fill="#241047"/>
-<rect x="388.8" y="280" width="10.3" height="10" fill="#241047"/>
-<rect x="401.1" y="280" width="10.3" height="10" fill="#241047"/>
-<rect x="413.4" y="280" width="10.3" height="10" fill="#241047"/>
-<rect x="425.7" y="280" width="10.3" height="10" fill="#241047"/>
-<text x="452" y="290" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#00f0ff">70/100</text>
+<rect x="192" y="280" width="246" height="10" fill="url(#pd)"/>
+<g clip-path="url(#c6)"><rect x="192" y="280" width="246" height="10" fill="url(#pc)"/></g>
+<text x="452" y="290" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#00f0ff" opacity="0">70/100<animate attributeName="opacity" from="0" to="1" begin="2.70s" dur="0.3s" fill="freeze"/></text>
 </svg>

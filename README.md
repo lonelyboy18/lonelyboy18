@@ -20,6 +20,8 @@
 </tr>
 </table>
 
+<p><img src="./assets/tagline.svg" alt="Turning ideas into real-world projects, one commit at a time." width="100%"></p>
+
 I am a third-year BCA student in Goa. I build AI-powered apps, play guitar, edit video and train calisthenics. I like to find the root cause of a bug, and I lean on AI tools to debug faster. Most of my source code is in private repos, so ask me for a demo.
 
 <p><img src="./assets/h-quest.svg" alt="MAIN QUEST: Major projects" width="100%"></p>

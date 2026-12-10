@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="JOIN THE PARTY: Find me online">
-<rect width="900" height="56" fill="#0d0221"/><rect x="0" y="0" width="8" height="56" fill="#a855f7"/>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a855f7" stop-opacity="0"/><stop offset=".5" stop-color="#a855f7" stop-opacity=".22"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></linearGradient></defs>
+<rect width="900" height="56" fill="#0d0221"/>
+<rect width="8" height="56" fill="#a855f7"><animate attributeName="height" from="0" to="56" dur="0.5s" fill="freeze"/></rect>
 <path d="M8 55H900" stroke="#3a1c71" stroke-width="2"/>
+<rect x="-160" width="160" height="56" fill="url(#g)"><animate attributeName="x" values="-160;900;900" keyTimes="0;.35;1" dur="6s" begin="4.9s" repeatCount="indefinite"/></rect>
 <text x="26" y="36" font-family="Impact,Arial Black,sans-serif" font-size="28" fill="#a855f7">JOIN THE PARTY</text>
 <text x="884" y="34" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="14" fill="#9b86c9">// Find me online</text>
-<path d="M896 0V56" stroke="#a855f7" stroke-width="3" opacity="0.5"/></svg>
+<path d="M896 0V56" stroke="#a855f7" stroke-width="3"><animate attributeName="opacity" values=".25;.8;.25" dur="2.4s" repeatCount="indefinite"/></path></svg>

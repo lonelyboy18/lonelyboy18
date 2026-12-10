@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Wilbur Nathan Fernandes, full-stack developer, AI app builder, musician, video editor">
 <rect width="900" height="200" fill="#0d0221"/>
-<rect x="0" y="0" width="900" height="6" fill="#ffd319"/><rect x="0" y="194" width="900" height="6" fill="#ff2975"/>
+<rect width="900" height="6" fill="#ffd319"/><rect y="194" width="900" height="6" fill="#ff2975"><animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/></rect>
 <g stroke="#3a1c71" stroke-width="1"><path d="M0 40H900M0 80H900M0 120H900M0 160H900"/><path d="M150 0V200M300 0V200M450 0V200M600 0V200M750 0V200"/></g>
-<text x="40" y="52" font-family="Consolas,Menlo,monospace" font-size="16" fill="#00f0ff">&gt; player_one.load()</text>
-<text x="38" y="112" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#ff2975">WILBUR NATHAN</text>
-<text x="42" y="116" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#00f0ff" opacity="0.55">WILBUR NATHAN</text>
+<text x="40" y="52" font-family="Consolas,Menlo,'Courier New',monospace" font-size="16" fill="#00f0ff">&gt; player_one.load()<tspan>_<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+<text x="38" y="112" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#ff2975" opacity="1">WILBUR NATHAN<animate attributeName="x" values="38;38;33;42;35;40;38" keyTimes="0;.86;.88;.9;.92;.94;1" dur="4s" repeatCount="indefinite"/></text>
+<text x="42" y="116" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#00f0ff" opacity="0.55">WILBUR NATHAN<animate attributeName="x" values="42;42;48;37;46;40;42" keyTimes="0;.86;.88;.9;.92;.94;1" dur="4s" repeatCount="indefinite"/></text>
 <text x="40" y="114" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#ffd319">WILBUR NATHAN</text>
 <text x="40" y="164" font-family="Impact,Arial Black,sans-serif" font-size="40" fill="#f0e9ff">FERNANDES</text>
-<text x="860" y="60" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#a855f7">FULL-STACK DEV</text>
-<text x="860" y="86" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#ffd319">AI APP BUILDER</text>
-<text x="860" y="112" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#ff2975">MUSICIAN</text>
-<text x="860" y="138" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#00f0ff">VIDEO EDITOR</text>
-<text x="860" y="176" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="13" fill="#9b86c9">GOA, INDIA · BCA 2027</text>
+<text x="860" y="60" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="15" fill="#a855f7" opacity="0">FULL-STACK DEV<animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.5s" fill="freeze"/></text>
+<text x="860" y="86" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="15" fill="#ffd319" opacity="0">AI APP BUILDER<animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.5s" fill="freeze"/></text>
+<text x="860" y="112" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="15" fill="#ff2975" opacity="0">MUSICIAN<animate attributeName="opacity" from="0" to="1" begin="1.00s" dur="0.5s" fill="freeze"/></text>
+<text x="860" y="138" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="15" fill="#00f0ff" opacity="0">VIDEO EDITOR<animate attributeName="opacity" from="0" to="1" begin="1.35s" dur="0.5s" fill="freeze"/></text>
+<text x="860" y="176" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#9b86c9">GOA, INDIA · BCA 2027</text>
+<rect width="900" height="3" fill="#00f0ff" opacity=".28"><animate attributeName="y" values="-4;204" dur="3.6s" repeatCount="indefinite"/></rect>
 </svg>
