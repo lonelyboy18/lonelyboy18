@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td width="300" valign="top"><img src="./assets/portrait.jpg" alt="Wilbur at an arcade" width="280"></td>
+<td width="340" valign="top"><img src="./assets/portrait.jpg" alt="Wilbur sitting on a stool in an arcade" width="320"></td>
 <td valign="top">
 
 <img src="./assets/stats.svg" alt="Player one stat sheet: class full-stack developer, level 3, attribute bars" width="520">
