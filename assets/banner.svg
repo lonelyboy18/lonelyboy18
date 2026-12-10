@@ -1,17 +1,15 @@
-<svg width="1200" height="200" viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#08091A"/>
-      <stop offset="100%" stop-color="#1B1042"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4F8EF7"/>
-      <stop offset="100%" stop-color="#9B59F5"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="200" fill="url(#bg)"/>
-  <rect y="0" width="1200" height="4" fill="url(#accent)"/>
-  <rect y="196" width="1200" height="4" fill="url(#accent)"/>
-  <text x="600" y="98" font-family="'Fira Code', 'Courier New', monospace" font-size="42" font-weight="700" fill="#4F8EF7" text-anchor="middle">Wilbur Nathan Fernandes</text>
-  <text x="600" y="138" font-family="'Fira Code', 'Courier New', monospace" font-size="17" fill="#9898BB" text-anchor="middle">AI &amp; Full-Stack Developer  |  BCA Student  |  Cybersecurity Enthusiast</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Wilbur Nathan Fernandes, full-stack developer, AI app builder, musician, video editor">
+<rect width="900" height="200" fill="#0d0221"/>
+<rect x="0" y="0" width="900" height="6" fill="#ffd319"/><rect x="0" y="194" width="900" height="6" fill="#ff2975"/>
+<g stroke="#3a1c71" stroke-width="1"><path d="M0 40H900M0 80H900M0 120H900M0 160H900"/><path d="M150 0V200M300 0V200M450 0V200M600 0V200M750 0V200"/></g>
+<text x="40" y="52" font-family="Consolas,Menlo,monospace" font-size="16" fill="#00f0ff">&gt; player_one.load()</text>
+<text x="38" y="112" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#ff2975">WILBUR NATHAN</text>
+<text x="42" y="116" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#00f0ff" opacity="0.55">WILBUR NATHAN</text>
+<text x="40" y="114" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#ffd319">WILBUR NATHAN</text>
+<text x="40" y="164" font-family="Impact,Arial Black,sans-serif" font-size="40" fill="#f0e9ff">FERNANDES</text>
+<text x="860" y="60" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#a855f7">FULL-STACK DEV</text>
+<text x="860" y="86" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#ffd319">AI APP BUILDER</text>
+<text x="860" y="112" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#ff2975">MUSICIAN</text>
+<text x="860" y="138" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="15" fill="#00f0ff">VIDEO EDITOR</text>
+<text x="860" y="176" text-anchor="end" font-family="Consolas,Menlo,monospace" font-size="13" fill="#9b86c9">GOA, INDIA · BCA 2027</text>
 </svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="JOIN THE PARTY: Find me online">
+<rect width="900" height="56" fill="#0d0221"/><rect x="0" y="0" width="8" height="56" fill="#a855f7"/>
+<path d="M8 55H900" stroke="#3a1c71" stroke-width="2"/>
+<text x="26" y="36" font-family="Impact,Arial Black,sans-serif" font-size="28" fill="#a855f7">JOIN THE PARTY</text>
+<text x="884" y="34" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="14" fill="#9b86c9">// Find me online</text>
+<path d="M896 0V56" stroke="#a855f7" stroke-width="3" opacity="0.5"/></svg>
