@@ -6,14 +6,14 @@
 
 <p align="center"><img src="./assets/portrait.jpg" alt="Wilbur sitting on a stool in an arcade" width="360"></p>
 
-<p align="center"><img src="./assets/stats.svg" alt="Player one card: full-stack developer, final-year BCA, 8+ projects shipped, 5 internships, founder of Wilsify AI, plays guitar" width="420"></p>
+<p align="center"><img src="./assets/stats.svg" alt="Player one card: full-stack developer, final-year BCA, 8+ projects shipped, 5 internships, founder of Wilsify AI, plays guitar for almost 9 years" width="420"></p>
 
 <p align="center"><b>BCA progress</b><br>
 <img src="https://img.shields.io/badge/Year%201-ffd319?style=flat-square&labelColor=0d0221&color=ffd319" alt="Year 1"> <img src="https://img.shields.io/badge/Year%202-ff2975?style=flat-square&labelColor=0d0221&color=ff2975" alt="Year 2"> <img src="https://img.shields.io/badge/Year%203%2C%20in%20progress-00f0ff?style=flat-square&labelColor=0d0221&color=00f0ff" alt="Year 3, in progress"> <img src="https://img.shields.io/badge/MCA%20next-a855f7?style=flat-square&labelColor=0d0221&color=a855f7" alt="MCA next"></p>
 
-<p align="center"><img src="./assets/tagline.svg" alt="Final-year BCA student from Goa. Founder of Wilsify AI. I build web and AI apps, and I play guitar." width="600"></p>
+<p align="center"><img src="./assets/tagline.svg" alt="Guitarist for almost 9 years. Into coding since 9th standard. Final-year BCA student from Goa. Founder of Wilsify AI." width="600"></p>
 
-I'm a final-year BCA student from Goa. I build web and AI apps, and I'm the founder of Wilsify AI, a platform for learning music. Outside of code I play guitar, edit videos and train calisthenics. Most of my code is in private repos, so ask me if you want a demo.
+I'm Wilbur, a final-year BCA student from Goa. Guitar is where my journey started, and I've been playing for almost 9 years. I got into coding in 9th standard after watching movies, and I've been learning and building more ever since. I'm the founder of Wilsify AI, a platform for learning music. I also edit videos and train calisthenics. Most of my code is in private repos, so ask me if you want a demo.
 
 <p align="center"><img src="./assets/h-quest.svg" alt="MAIN QUEST: Major projects" width="600"></p>
 
