@@ -6,14 +6,14 @@
 
 <p align="center"><img src="./assets/portrait.jpg" alt="Wilbur sitting on a stool in an arcade" width="360"></p>
 
-<p align="center"><img src="./assets/stats.svg" alt="Player one stat sheet: class full-stack developer, level 3, attribute bars" width="420"></p>
+<p align="center"><img src="./assets/stats.svg" alt="Player one card: full-stack developer, final-year BCA, 8+ projects shipped, 5 internships, founder of Wilsify AI, plays guitar" width="420"></p>
 
 <p align="center"><b>BCA progress</b><br>
 <img src="https://img.shields.io/badge/Year%201-ffd319?style=flat-square&labelColor=0d0221&color=ffd319" alt="Year 1"> <img src="https://img.shields.io/badge/Year%202-ff2975?style=flat-square&labelColor=0d0221&color=ff2975" alt="Year 2"> <img src="https://img.shields.io/badge/Year%203%2C%20in%20progress-00f0ff?style=flat-square&labelColor=0d0221&color=00f0ff" alt="Year 3, in progress"> <img src="https://img.shields.io/badge/MCA%20next-a855f7?style=flat-square&labelColor=0d0221&color=a855f7" alt="MCA next"></p>
 
-<p align="center"><img src="./assets/tagline.svg" alt="Turning ideas into real-world projects, one commit at a time." width="600"></p>
+<p align="center"><img src="./assets/tagline.svg" alt="Final-year BCA student from Goa. Founder of Wilsify AI. I build web and AI apps, and I play guitar." width="600"></p>
 
-I am a third-year BCA student in Goa. I build AI-powered apps, play guitar, edit video and train calisthenics. I like to find the root cause of a bug, and I lean on AI tools to debug faster. Most of my source code is in private repos, so ask me for a demo.
+I'm a final-year BCA student from Goa. I build web and AI apps, and I'm the founder of Wilsify AI, a platform for learning music. Outside of code I play guitar, edit videos and train calisthenics. Most of my code is in private repos, so ask me if you want a demo.
 
 <p align="center"><img src="./assets/h-quest.svg" alt="MAIN QUEST: Major projects" width="600"></p>
 
@@ -57,7 +57,7 @@ I am a third-year BCA student in Goa. I build AI-powered apps, play guitar, edit
 
 <p align="center"><img src="./assets/h-skills.svg" alt="PASSIVE SKILLS: What I am good at" width="600"></p>
 
-<img src="https://img.shields.io/badge/Problem%20solving-ffd319?style=for-the-badge&labelColor=0d0221&color=ffd319" alt="Problem solving"> <img src="https://img.shields.io/badge/AI--assisted%20debugging-ff2975?style=for-the-badge&labelColor=0d0221&color=ff2975" alt="AI-assisted debugging"> <img src="https://img.shields.io/badge/Root--cause%20analysis-00f0ff?style=for-the-badge&labelColor=0d0221&color=00f0ff" alt="Root-cause analysis"> <a href="https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"><img src="https://img.shields.io/badge/Prompt%20engineering-a855f7?style=for-the-badge&labelColor=0d0221&color=a855f7" alt="Prompt engineering"></a> <img src="https://img.shields.io/badge/API%20integration-ffd319?style=for-the-badge&labelColor=0d0221&color=ffd319" alt="API integration"> <img src="https://img.shields.io/badge/Full--stack%20architecture-ff2975?style=for-the-badge&labelColor=0d0221&color=ff2975" alt="Full-stack architecture"> <img src="https://img.shields.io/badge/Git%20workflow-00f0ff?style=for-the-badge&labelColor=0d0221&color=00f0ff" alt="Git workflow"> <img src="https://img.shields.io/badge/Fast%20learner-a855f7?style=for-the-badge&labelColor=0d0221&color=a855f7" alt="Fast learner"> <img src="https://img.shields.io/badge/Video%20editing-ffd319?style=for-the-badge&labelColor=0d0221&color=ffd319" alt="Video editing"> <img src="https://img.shields.io/badge/Thumbnail%20design-ff2975?style=for-the-badge&labelColor=0d0221&color=ff2975" alt="Thumbnail design">
+<img src="https://img.shields.io/badge/AI--assisted%20debugging-ff2975?style=for-the-badge&labelColor=0d0221&color=ff2975" alt="AI-assisted debugging"> <a href="https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"><img src="https://img.shields.io/badge/Prompt%20engineering-a855f7?style=for-the-badge&labelColor=0d0221&color=a855f7" alt="Prompt engineering"></a> <img src="https://img.shields.io/badge/API%20integration-ffd319?style=for-the-badge&labelColor=0d0221&color=ffd319" alt="API integration"> <img src="https://img.shields.io/badge/Video%20editing-ffd319?style=for-the-badge&labelColor=0d0221&color=ffd319" alt="Video editing"> <img src="https://img.shields.io/badge/Thumbnail%20design-ff2975?style=for-the-badge&labelColor=0d0221&color=ff2975" alt="Thumbnail design">
 
 <p align="center"><img src="./assets/h-inv.svg" alt="INVENTORY: Tech stack" width="600"></p>
 
@@ -76,17 +76,14 @@ I am a third-year BCA student in Goa. I build AI-powered apps, play guitar, edit
 **Tools**<br>
 <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-ffd319?style=flat-square&labelColor=0d0221&color=ffd319" alt="Git"></a> <a href="https://github.com"><img src="https://img.shields.io/badge/GitHub-ff2975?style=flat-square&labelColor=0d0221&color=ff2975" alt="GitHub"></a> <a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS%20Code-00f0ff?style=flat-square&labelColor=0d0221&color=00f0ff" alt="VS Code"></a> <a href="https://www.figma.com"><img src="https://img.shields.io/badge/Figma-a855f7?style=flat-square&labelColor=0d0221&color=a855f7" alt="Figma"></a> <a href="https://www.linux.org"><img src="https://img.shields.io/badge/Linux-ffd319?style=flat-square&labelColor=0d0221&color=ffd319" alt="Linux"></a> <a href="https://www.blackmagicdesign.com/products/davinciresolve"><img src="https://img.shields.io/badge/DaVinci%20Resolve-ff2975?style=flat-square&labelColor=0d0221&color=ff2975" alt="DaVinci Resolve"></a>
 
-**Also used**<br>
-<a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/Flask-ff2975?style=flat-square&labelColor=0d0221&color=ff2975" alt="Flask"></a> <a href="https://www.djangoproject.com"><img src="https://img.shields.io/badge/Django-00f0ff?style=flat-square&labelColor=0d0221&color=00f0ff" alt="Django"></a> <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-a855f7?style=flat-square&labelColor=0d0221&color=a855f7" alt="Laravel"></a> <a href="https://www.php.net"><img src="https://img.shields.io/badge/PHP-ffd319?style=flat-square&labelColor=0d0221&color=ffd319" alt="PHP"></a> <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://img.shields.io/badge/C-ff2975?style=flat-square&labelColor=0d0221&color=ff2975" alt="C"></a> <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-00f0ff?style=flat-square&labelColor=0d0221&color=00f0ff" alt="Kotlin"></a> <a href="https://www.swift.org"><img src="https://img.shields.io/badge/Swift-a855f7?style=flat-square&labelColor=0d0221&color=a855f7" alt="Swift"></a> <a href="https://www.tensorflow.org"><img src="https://img.shields.io/badge/TensorFlow-ffd319?style=flat-square&labelColor=0d0221&color=ffd319" alt="TensorFlow"></a> <a href="https://opencv.org"><img src="https://img.shields.io/badge/OpenCV-ff2975?style=flat-square&labelColor=0d0221&color=ff2975" alt="OpenCV"></a> <a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/Scikit--learn-00f0ff?style=flat-square&labelColor=0d0221&color=00f0ff" alt="Scikit-learn"></a> <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-a855f7?style=flat-square&labelColor=0d0221&color=a855f7" alt="Pandas"></a> <a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-ffd319?style=flat-square&labelColor=0d0221&color=ffd319" alt="NumPy"></a>
-
 <p align="center"><img src="./assets/h-log.svg" alt="QUEST LOG: Experience" width="600"></p>
 
-- **App Development Intern** · InternsForge Skill India<br>*Aug – Oct 2026*
-- **Cyber Security Intern** · InternsForge Skill India<br>*Jun – Sep 2026*
-- **Digital Marketing and AI Research Intern** · AnklyticX<br>*Aug – Sep 2026*
+- **App Development Intern** · InternsForge Skill India<br>*Aug to Oct 2026*
+- **Cyber Security Intern** · InternsForge Skill India<br>*Jun to Sep 2026*
+- **Digital Marketing and AI Research Intern** · AnklyticX<br>*Aug to Sep 2026*
 - **Video Editing Intern** · PBN Bharat<br>*2026*
 - **Video Editing and Thumbnail Design** · Freelance<br>*From Aug 2026*
-- **Web Development Intern** · Flashlab Creative<br>*1 – 12 Jun 2026*
+- **Web Development Intern** · Flashlab Creative<br>*1 to 12 Jun 2026*
 
 <p align="center"><img src="./assets/h-ach.svg" alt="ACHIEVEMENTS: Certificates and wins" width="600"></p>
 
@@ -121,4 +118,4 @@ Music is the reason Wilsify AI exists: chord detection, tabs and a tutor for pra
 
 <a href="https://discord.com/users/1429848989112733799"><img src="https://img.shields.io/badge/CONTACT-Discord-ffd319?style=for-the-badge&labelColor=0d0221" alt="Discord"></a> <a href="https://www.instagram.com/wilbur_acoustix_18/"><img src="https://img.shields.io/badge/INSTAGRAM-%40wilbur__acoustix__18-ff2975?style=for-the-badge&labelColor=0d0221" alt="@wilbur_acoustix_18"></a> <a href="mailto:wilburfernandes8@gmail.com"><img src="https://img.shields.io/badge/EMAIL-wilburfernandes8%40gmail.com-00f0ff?style=for-the-badge&labelColor=0d0221" alt="wilburfernandes8@gmail.com"></a>
 
-<p align="center"><i>Turning ideas into real-world projects, one commit at a time.</i></p>
+<p align="center"><i>Say hi on Discord, Instagram or email.</i></p>
